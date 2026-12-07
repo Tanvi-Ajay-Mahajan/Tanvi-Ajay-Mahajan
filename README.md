@@ -46,21 +46,6 @@
 - VS Code
 - Postman
 
----
-
-## 🌟 Featured Projects
-
-### 📚 PYQ Portal
-A web platform for students to access and manage Previous Year Question Papers efficiently.
-
-**Tech Used:** Angular, Node.js, MongoDB
-
-### 💻 CodeBrowser
-A coding platform/project for browsing, organizing, and managing code.
-
-**Tech Used:** Angular, JavaScript, Node.js
-
----
 
 ## 🤝 Connect With Me
 
